@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: 
+    linear-gradient(rgba(166, 158, 50, 0.45), rgba(35, 20, 65, 0.45)),
+    url("./premium_photo-1697730150003-26a1d469adb4.avif") center / cover no-repeat;
+}
+
+/* Главная карточка */
+body > div {
+  width: 380px;
+  min-height: 430px;
+  border-radius: 12px;
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* Верхний блок */
+.block1 {
+  background: #ff2d55;
+  color: white;
+  text-align: center;
+  padding: 28px 20px 22px;
+}
+
+#month {
+  display: block;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+#weekday {
+  display: block;
+  margin-top: 45px;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+/* Нижний блок */
+.block2 {
+  height: 300px;
+  padding: 25px 20px 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  text-align: center;
+
+  background: rgba(60, 45, 75, 0.45);
+}
+
+#date {
+  font-size: 130px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+#year {
+  margin-top: 35px;
+  font-size: 32px;
+  font-weight: 500;
+}
